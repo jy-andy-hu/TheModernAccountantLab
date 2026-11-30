@@ -5,23 +5,15 @@ categories: [Analytics, Strategy, In-Depth]
 order: 13
 ---
 
-:::{.callout-note}
-
-## Coming Soon
-
-This course is in development. The outline below is a preview and may change.
-
-:::
-
 ## Description
 
 Analytics and AI are only as good as the data beneath them. Yet in many finance teams, data lives in spreadsheets, disconnected systems and individual heads. This session is for finance leaders who need to make decisions about data without becoming technologists. We will discuss data as a strategic asset, what a modern data platform is and what it costs, who owns data quality, and how to structure a finance analytics team and roadmap. The course is a standalone offering and does not belong to any single arena.
 
 ## Length
 
-To be determined.
+4 hours
 
-## Key Takeaways (Preview)
+## Key Takeaways
 
 Upon completion of this course, you will understand:
 
@@ -31,6 +23,7 @@ Upon completion of this course, you will understand:
 - How to set up data ownership, quality controls and governance in finance
 - How to organize a finance analytics team: roles, skills, and build versus buy
 - How to connect analytics strategy to AI readiness, and how to make the business case
+- How to manage through changes
 
 ## Target Audience
 

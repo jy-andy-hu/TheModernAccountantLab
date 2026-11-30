@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,16 +10,57 @@
 
 <title>To-Dos, Before Our Session Begins – The Modern Accountant’s Lab</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
   width: 0.8em;
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
 </style>
 
@@ -37,10 +78,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3db365c9c97887be4aa8f125fe5384f1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f6848a5dec086418dcc82864627c7b79.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -150,7 +191,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../python.html">Python Arena</a></li><li class="breadcrumb-item"><a href="../chapters/ExcelPython.html">1. Excel and Python: A Tale of Two Power Tools</a></li><li class="breadcrumb-item"><a href="../chapters/ExcelPython-before-we-start.html">To Do, Before We Start</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../python.html">Python Arena</a></li><li class="breadcrumb-item"><a href="../chapters/ExcelPython.html">1. Excel and Python: A Tale of Two Power Tools</a></li><li class="breadcrumb-item"><a href="../chapters/Setup-pythoninexcel.html">To Do, Before We Start</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -217,7 +258,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../chapters/ExcelPython-before-we-start.html" class="sidebar-item-text sidebar-link active">
+  <a href="../chapters/Setup-pythoninexcel.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">To Do, Before We Start</span></a>
   </div>
 </li>
@@ -357,46 +398,23 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false">
- <span class="menu-text">2. Elevate Accounting with Analytics in R</span></a>
+ <span class="menu-text">2. AI with R</span></a>
           <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
       <ul id="quarto-sidebar-section-11" class="collapse list-unstyled sidebar-section depth2 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ElevateAccountingWithAnalytics-R.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Overview</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../chapters/ElevateAccountingWithAnalytics-R-before-we-start.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">To Do, Before We Start</span></a>
-  </div>
-</li>
       </ul>
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" role="navigation" aria-expanded="false">
- <span class="menu-text">3. AI with R</span></a>
+ <span class="menu-text">3. “GAAP” for Data Visualization</span></a>
           <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
       <ul id="quarto-sidebar-section-12" class="collapse list-unstyled sidebar-section depth2 ">  
-      </ul>
-  </li>
-          <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" role="navigation" aria-expanded="false">
- <span class="menu-text">4. “GAAP” for Data Visualization</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-13" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/GAAPforDataVisualization.html" class="sidebar-item-text sidebar-link">
@@ -407,13 +425,13 @@ ul.task-list li input[type="checkbox"] {
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" role="navigation" aria-expanded="false">
- <span class="menu-text">5. Debit Databases, Credit Analytics</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" role="navigation" aria-expanded="false">
+ <span class="menu-text">4. Debit Databases, Credit Analytics</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-14" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-13" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/DebitDatabase.html" class="sidebar-item-text sidebar-link">
@@ -434,20 +452,20 @@ ul.task-list li input[type="checkbox"] {
       <div class="sidebar-item-container"> 
             <a href="../powerbi.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Power BI &amp; Fabric Arena</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-15" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-14" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" role="navigation" aria-expanded="false">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" role="navigation" aria-expanded="false">
  <span class="menu-text">Bootcamp: Power BI for Power Accountants</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" role="navigation" aria-expanded="false" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-16" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-15" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/PBI_ForAccountantSeries.html" class="sidebar-item-text sidebar-link">
@@ -464,13 +482,13 @@ ul.task-list li input[type="checkbox"] {
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" role="navigation" aria-expanded="false">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" role="navigation" aria-expanded="false">
  <span class="menu-text">1. Managing Budget</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" role="navigation" aria-expanded="false" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-17" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-16" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/PBI_ManageBudget.html" class="sidebar-item-text sidebar-link">
@@ -487,13 +505,13 @@ ul.task-list li input[type="checkbox"] {
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" role="navigation" aria-expanded="false">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" role="navigation" aria-expanded="false">
  <span class="menu-text">2. Engaging Custom Financial Statements</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" role="navigation" aria-expanded="false" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-18" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-17" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/PBI_FinancialStatements.html" class="sidebar-item-text sidebar-link">
@@ -510,24 +528,24 @@ ul.task-list li input[type="checkbox"] {
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" role="navigation" aria-expanded="false">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" role="navigation" aria-expanded="false">
  <span class="menu-text">3. AI with Power BI</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" role="navigation" aria-expanded="false" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-18" class="collapse list-unstyled sidebar-section depth2 ">  
+      </ul>
+  </li>
+          <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" role="navigation" aria-expanded="false">
+ <span class="menu-text">4. Big Data and Modern Data Platform</span></a>
           <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
       <ul id="quarto-sidebar-section-19" class="collapse list-unstyled sidebar-section depth2 ">  
-      </ul>
-  </li>
-          <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" role="navigation" aria-expanded="false">
- <span class="menu-text">4. Big Data and Modern Data Platform</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-20" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ModernDataPlatform.html" class="sidebar-item-text sidebar-link">
@@ -542,20 +560,20 @@ ul.task-list li input[type="checkbox"] {
       <div class="sidebar-item-container"> 
             <a href="../excel.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Excel Arena</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-21" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-21" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-20" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-22" role="navigation" aria-expanded="false">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-21" role="navigation" aria-expanded="false">
  <span class="menu-text">1. Modern “Excel-erated” Accounting</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-22" role="navigation" aria-expanded="false" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-21" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-22" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-21" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/ExcelerateAccounting.html" class="sidebar-item-text sidebar-link">
@@ -572,35 +590,35 @@ ul.task-list li input[type="checkbox"] {
   </li>
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-23" role="navigation" aria-expanded="false">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-22" role="navigation" aria-expanded="false">
  <span class="menu-text">2. AI with Excel</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-23" role="navigation" aria-expanded="false" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-22" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-23" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-22" class="collapse list-unstyled sidebar-section depth2 ">  
       </ul>
   </li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-24" role="navigation" aria-expanded="true">
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-23" role="navigation" aria-expanded="true">
  <span class="menu-text">Standalone Courses</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-24" role="navigation" aria-expanded="true" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-23" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-24" class="collapse list-unstyled sidebar-section depth1 show">  
+      <ul id="quarto-sidebar-section-23" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-25" role="navigation" aria-expanded="false">
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-24" role="navigation" aria-expanded="false">
  <span class="menu-text">Analytics Strategy for Finance Leaders</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-25" role="navigation" aria-expanded="false" aria-label="Toggle section">
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-24" role="navigation" aria-expanded="false" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
       </div>
-      <ul id="quarto-sidebar-section-25" class="collapse list-unstyled sidebar-section depth2 ">  
+      <ul id="quarto-sidebar-section-24" class="collapse list-unstyled sidebar-section depth2 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../chapters/AnalyticsStrategy-Leaders.html" class="sidebar-item-text sidebar-link">
@@ -622,14 +640,18 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#why-chores-before-our-session-even-begins" id="toc-why-chores-before-our-session-even-begins" class="nav-link active" data-scroll-target="#why-chores-before-our-session-even-begins">Why Chores Before Our Session Even Begins?</a></li>
-  <li><a href="#what-setups-do-we-need" id="toc-what-setups-do-we-need" class="nav-link" data-scroll-target="#what-setups-do-we-need">What Setups Do We Need?</a></li>
+  <li><a href="#what-setups-do-we-need" id="toc-what-setups-do-we-need" class="nav-link" data-scroll-target="#what-setups-do-we-need">What Setups Do We Need?</a>
+  <ul class="collapse">
+  <li><a href="#test-python-in-excel" id="toc-test-python-in-excel" class="nav-link" data-scroll-target="#test-python-in-excel">Test Python in Excel</a></li>
+  </ul></li>
+  <li><a href="#no-access-to-python-in-excel" id="toc-no-access-to-python-in-excel" class="nav-link" data-scroll-target="#no-access-to-python-in-excel">No Access to Python in Excel?</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../python.html">Python Arena</a></li><li class="breadcrumb-item"><a href="../chapters/ExcelPython.html">1. Excel and Python: A Tale of Two Power Tools</a></li><li class="breadcrumb-item"><a href="../chapters/ExcelPython-before-we-start.html">To Do, Before We Start</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../python.html">Python Arena</a></li><li class="breadcrumb-item"><a href="../chapters/ExcelPython.html">1. Excel and Python: A Tale of Two Power Tools</a></li><li class="breadcrumb-item"><a href="../chapters/Setup-pythoninexcel.html">To Do, Before We Start</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">To-Dos, Before Our Session Begins</h1>
 </div>
@@ -657,35 +679,98 @@ ul.task-list li input[type="checkbox"] {
 <section id="why-chores-before-our-session-even-begins" class="level2">
 <h2 class="anchored" data-anchor-id="why-chores-before-our-session-even-begins">Why Chores Before Our Session Even Begins?</h2>
 <ol type="1">
-<li><p>Running Python is not natively supported in Excel environment, so to achieve the best of both worlds, we need to set up a bit.</p></li>
-<li><p>This session is designed to be a beginner friendly environment in live seminar/lab style. To follow along, we need to have the same tools to work with. We are completing setups before our session so that we can dive right into the good stuff in our session.</p></li>
+<li><p>This session uses Python in Excel, which is built into Microsoft 365, so there is nothing to install. However, not every Microsoft 365 subscription includes it, and some include it only as a preview feature. We need to check this ahead of time.</p></li>
+<li><p>This session is designed to be a beginner-friendly environment in live seminar/lab style. To follow along, we need to have the same tools to work with. We are completing setups before our session so that we can dive right into the good stuff in our session.</p></li>
 </ol>
-<p><strong><em>Please ensure all of the setups in the “What Setups Do We Need?” completed before joining the session.</em></strong></p>
+<p><strong><em>Please ensure all of the setups in the “What Setups Do We Need?” section are completed before joining the session. We recommend starting at least one week ahead, so there is time to sort out any problems.</em></strong></p>
+<p>💡 <strong>Don’t have access to Python in Excel? You can still take this course.</strong> See <a href="#no-access-to-python-in-excel">No Access to Python in Excel?</a> below.</p>
 </section>
 <section id="what-setups-do-we-need" class="level2">
 <h2 class="anchored" data-anchor-id="what-setups-do-we-need">What Setups Do We Need?</h2>
 <ol type="1">
 <li><p>Personal laptop.</p>
 <ul>
-<li><p>Windows OS preferred, as I will be using a Windows laptop for the session.</p></li>
+<li><p>Windows OS preferred, as I will be using a Windows laptop for the session, but macOS works too. Excel for iPad, iPhone and Android can’t run Python in Excel.</p></li>
 <li><p><strong><em>Why Personal laptops?</em></strong></p>
 <ul>
-<li>Company-managed laptops tend to have restrictive IT policies that tend to prohit us from installing the tools as we need.</li>
+<li>Company-managed laptops tend to have restrictive IT policies that prevent us from changing settings or updating Excel as we need. Some organizations also restrict Python in Excel for work accounts.</li>
 </ul></li>
 </ul></li>
-<li><p>Microsoft Excel (Microsoft 365 version) with personal microsoft account signed in. (see <a href="../chapters/Setup-anacondacode.html">how-to</a>)</p>
+<li><p>Microsoft Excel (Microsoft 365 version), signed in with the account that holds your subscription.</p>
 <ul>
-<li><p>Preferrably desktop app</p></li>
-<li><p>Alternatively, Excel Online (via Microsoft Account, see “2”)</p></li>
-<li><p><strong><em>Why Personal Account?</em></strong></p>
+<li><p>Preferably the desktop app. To sign in, open Excel, select <strong>Sign in</strong> in the top-right corner and use the email address that holds your Microsoft 365 subscription.</p></li>
+<li><p>Alternatively, Excel on the web at <a href="https://www.office.com">office.com</a>.</p></li>
+<li><p>Update Excel a day or two before the session. In Excel for Windows, go to <strong>File &gt; Account &gt; Update Options &gt; Update Now</strong>.</p></li>
+</ul></li>
+<li><p>Access to Python in Excel.</p>
 <ul>
-<li>Similar to the above, organization Microsoft 365 accounts tend to have restrictive IT policies that tend to prohit us from installing Add-ins, which are needed for this workshop.</li>
+<li><p>Check Microsoft’s <a href="https://support.microsoft.com/en-us/office/python-in-excel-availability-781383e6-86b9-4156-84fb-93e786f7cab0">Python in Excel availability</a> page to see whether your subscription and version of Excel include it. To check your subscription type, sign in at <a href="https://account.microsoft.com/services">account.microsoft.com</a>. To check your Excel version, open Excel and go to <strong>File &gt; Account &gt; About Excel</strong>.</p></li>
+<li><p>A stable internet connection. Python in Excel runs your Python code in the Microsoft cloud, not on your laptop, so it needs internet access to calculate.</p></li>
+<li><p>Once you have access, confirm that it works with the <a href="#test-python-in-excel">test formula</a> below.</p></li>
 </ul></li>
-</ul></li>
-<li><p>Anaconda Code and Anaconda Toolbox with an Anaconda Account signed in (see <a href="../chapters/Setup-anacondacode.html">how-to</a>)</p></li>
 </ol>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>If Python in Excel is a preview feature for you
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Turn on connected experiences.</strong> The preview needs Microsoft 365 connected experiences turned on. In Excel for Windows, go to <strong>File &gt; Account &gt; Account Privacy &gt; Manage Settings</strong> and make sure connected experiences are turned on.</li>
+<li><strong>Expect a monthly limit on fast (“premium”) compute.</strong> Our exercises are small and should fit comfortably. If you run out, formulas still work, but they may recalculate more slowly.</li>
+<li><strong>Things can look slightly different.</strong> Preview features change from month to month, so your screen may not match mine exactly. That’s normal.</li>
+</ul>
+</div>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Good to know for accountants
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Because the Python code runs in the Microsoft cloud, the data your formula references is sent to Microsoft for processing. During the session we will only use sample data that I provide. Before you use Python in Excel on client or company data, check your organization’s data policies. We will talk about this trade-off in the session.</p>
+</div>
+</div>
+<section id="test-python-in-excel" class="level3">
+<h3 class="anchored" data-anchor-id="test-python-in-excel">Test Python in Excel</h3>
+<p>This takes about two minutes and confirms that everything works.</p>
+<ol type="1">
+<li><p>Open a new blank workbook.</p></li>
+<li><p>In cell <strong>A1</strong>, type <code>=PY</code> and then press <strong>Tab</strong>. The cell turns into a Python cell, and a green <strong>PY</strong> label appears at the start of the formula bar.</p>
+<ul>
+<li>You can also go to the <strong>Formulas</strong> tab and select <strong>Insert Python</strong>.</li>
+</ul></li>
+<li><p>Type the following code, then press <strong>Ctrl + Enter</strong> to run it:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">"Hello from Python in Excel!"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
+<li><p>If the cell shows <code>Hello from Python in Excel!</code>, your setup is working. 🎉</p></li>
+</ol>
+<p><strong>Troubleshooting</strong></p>
+<ul>
+<li><em>There is no “Insert Python” button, or <code>=PY</code> isn’t recognized:</em> check your subscription and version against Microsoft’s <a href="https://support.microsoft.com/en-us/office/python-in-excel-availability-781383e6-86b9-4156-84fb-93e786f7cab0">availability page</a>, then update Excel and restart it.</li>
+<li><em>The cell shows <code>#BUSY!</code> for a long time:</em> check your internet connection and wait a minute. The first run of the day can be slow.</li>
+<li><em>The cell shows <code>#CONNECT!</code> or a privacy-related message:</em> turn on connected experiences (see the preview tips above).</li>
+<li><em>Still stuck?</em> Email me a screenshot of the error and of <strong>File &gt; Account</strong> at least 3 days before the session.</li>
+</ul>
+</section>
+</section>
+<section id="no-access-to-python-in-excel" class="level2">
+<h2 class="anchored" data-anchor-id="no-access-to-python-in-excel">No Access to Python in Excel?</h2>
+<p><strong>You can still take this course and get plenty out of it.</strong></p>
+<ul>
+<li><strong>Advanced Excel:</strong> the dynamic array half of the session works in any Microsoft 365 version of Excel, and in Excel 2021 or later. You can complete all of these exercises hands-on.</li>
+<li><strong>Introduction to Python:</strong> you will learn the Python concepts and see every Python exercise demonstrated live, along with the trade-offs of using Python in Excel. Many learners also find it helpful to work through the Python exercises with a classmate who has Python in Excel set up.</li>
+<li><strong>Want to try it hands-on?</strong> If you have never had Microsoft 365 Personal or Family, Microsoft usually offers a one-month free trial. It requires a payment method, so cancel before it renews if you don’t want to keep it. Python in Excel is a preview feature on these subscriptions, so see the preview tips above.</li>
+</ul>
 <p>On this note, <strong>CONGRATULATIONS! You have successfully finished all the technical setups required for this session!</strong>🎉🎉</p>
-<p>I will look forward to meeting you all soon and walk through this exciting learning journey together!!</p>
+<p>Head back to the <a href="../chapters/ExcelPython.html">course overview</a>. I will look forward to meeting you all soon and walk through this exciting learning journey together!!</p>
 
 
 </section>
@@ -742,13 +827,14 @@ ul.task-list li input[type="checkbox"] {
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

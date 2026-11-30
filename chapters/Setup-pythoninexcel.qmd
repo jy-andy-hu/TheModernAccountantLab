@@ -1,0 +1,90 @@
+---
+title: "To-Dos, Before Our Session Begins"
+---
+
+## Why Chores Before Our Session Even Begins?
+
+1. This session uses Python in Excel, which is built into Microsoft 365, so there is nothing to install. However, not every Microsoft 365 subscription includes it, and some include it only as a preview feature. We need to check this ahead of time.
+
+2. This session is designed to be a beginner-friendly environment in live seminar/lab style. To follow along, we need to have the same tools to work with. We are completing setups before our session so that we can dive right into the good stuff in our session.
+
+***Please ensure all of the setups in the "What Setups Do We Need?" section are completed before joining the session. We recommend starting at least one week ahead, so there is time to sort out any problems.***
+
+💡 **Don't have access to Python in Excel? You can still take this course.** See [No Access to Python in Excel?](#no-access-to-python-in-excel) below.
+
+## What Setups Do We Need?
+
+1. Personal laptop.
+
+    - Windows OS preferred, as I will be using a Windows laptop for the session, but macOS works too. Excel for iPad, iPhone and Android can't run Python in Excel.
+
+    - ***Why Personal laptops?***
+
+      - Company-managed laptops tend to have restrictive IT policies that prevent us from changing settings or updating Excel as we need. Some organizations also restrict Python in Excel for work accounts.
+
+2. Microsoft Excel (Microsoft 365 version), signed in with the account that holds your subscription.
+
+    - Preferably the desktop app. To sign in, open Excel, select **Sign in** in the top-right corner and use the email address that holds your Microsoft 365 subscription.
+
+    - Alternatively, Excel on the web at [office.com](https://www.office.com).
+
+    - Update Excel a day or two before the session. In Excel for Windows, go to **File > Account > Update Options > Update Now**.
+
+3. Access to Python in Excel.
+
+    - Check Microsoft's [Python in Excel availability](https://support.microsoft.com/en-us/office/python-in-excel-availability-781383e6-86b9-4156-84fb-93e786f7cab0) page to see whether your subscription and version of Excel include it. To check your subscription type, sign in at [account.microsoft.com](https://account.microsoft.com/services). To check your Excel version, open Excel and go to **File > Account > About Excel**.
+
+    - A stable internet connection. Python in Excel runs your Python code in the Microsoft cloud, not on your laptop, so it needs internet access to calculate.
+
+    - Once you have access, confirm that it works with the [test formula](#test-python-in-excel) below.
+
+::: {.callout-tip}
+## If Python in Excel is a preview feature for you
+
+- **Turn on connected experiences.** The preview needs Microsoft 365 connected experiences turned on. In Excel for Windows, go to **File > Account > Account Privacy > Manage Settings** and make sure connected experiences are turned on.
+- **Expect a monthly limit on fast ("premium") compute.** Our exercises are small and should fit comfortably. If you run out, formulas still work, but they may recalculate more slowly.
+- **Things can look slightly different.** Preview features change from month to month, so your screen may not match mine exactly. That's normal.
+:::
+
+::: {.callout-tip}
+## Good to know for accountants
+
+Because the Python code runs in the Microsoft cloud, the data your formula references is sent to Microsoft for processing. During the session we will only use sample data that I provide. Before you use Python in Excel on client or company data, check your organization's data policies. We will talk about this trade-off in the session.
+:::
+
+### Test Python in Excel
+
+This takes about two minutes and confirms that everything works.
+
+1. Open a new blank workbook.
+
+2. In cell **A1**, type `=PY` and then press **Tab**. The cell turns into a Python cell, and a green **PY** label appears at the start of the formula bar.
+
+    - You can also go to the **Formulas** tab and select **Insert Python**.
+
+3. Type the following code, then press **Ctrl + Enter** to run it:
+
+    ```python
+    "Hello from Python in Excel!"
+    ```
+
+4. If the cell shows `Hello from Python in Excel!`, your setup is working. 🎉
+
+**Troubleshooting**
+
+- *There is no "Insert Python" button, or `=PY` isn't recognized:* check your subscription and version against Microsoft's [availability page](https://support.microsoft.com/en-us/office/python-in-excel-availability-781383e6-86b9-4156-84fb-93e786f7cab0), then update Excel and restart it.
+- *The cell shows `#BUSY!` for a long time:* check your internet connection and wait a minute. The first run of the day can be slow.
+- *The cell shows `#CONNECT!` or a privacy-related message:* turn on connected experiences (see the preview tips above).
+- *Still stuck?* Email me a screenshot of the error and of **File > Account** at least 3 days before the session.
+
+## No Access to Python in Excel?
+
+**You can still take this course and get plenty out of it.**
+
+- **Advanced Excel:** the dynamic array half of the session works in any Microsoft 365 version of Excel, and in Excel 2021 or later. You can complete all of these exercises hands-on.
+- **Introduction to Python:** you will learn the Python concepts and see every Python exercise demonstrated live, along with the trade-offs of using Python in Excel. Many learners also find it helpful to work through the Python exercises with a classmate who has Python in Excel set up.
+- **Want to try it hands-on?** If you have never had Microsoft 365 Personal or Family, Microsoft usually offers a one-month free trial. It requires a payment method, so cancel before it renews if you don't want to keep it. Python in Excel is a preview feature on these subscriptions, so see the preview tips above.
+
+On this note, **CONGRATULATIONS! You have successfully finished all the technical setups required for this session!**🎉🎉
+
+Head back to the [course overview](ExcelPython.qmd). I will look forward to meeting you all soon and walk through this exciting learning journey together!!

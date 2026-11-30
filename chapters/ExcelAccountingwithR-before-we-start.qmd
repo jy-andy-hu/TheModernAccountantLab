@@ -1,33 +1,27 @@
 ---
 title: "To-Dos, Before Our Session Begins"
+aliases:
+  - ElevateAccountingWithAnalytics-R-before-we-start.html
 ---
 
 ## Why Chores Before Our Session Even Begins?
 
-This session is designed to be a beginner friendly environment in live seminar/lab style. To follow along, we need to have the same tools to work with. We are completing setups before our session so that we can dive right into the good stuff in our session. 
+This session is designed to be a beginner-friendly environment in live seminar/lab style. To follow along, we need to have the same tools to work with. We are completing setups before our session so that we can dive right into the good stuff in our session.
 
-***Please ensure all of the setups in the "What Setups Do We Need?" completed before joining the session.***
+***Please ensure all of the setups in the "What Setups Do We Need?" section are completed before joining the session.***
 
-## What Setups Do We Need? 
+## What Setups Do We Need?
 
 1. Personal laptop.
 
-  - Windows OS preferred, as I will be using a Windows laptop for the sessio, but macOS should also have no problem.
+    - Windows OS preferred, as I will be using a Windows laptop for the session, but macOS should also have no problem.
 
-  - ***Why Personal laptops?***
-    
-    - Company-managed laptops tend to have restrictive IT policies that tend to prohit us from installing the tools as we need.
+    - ***Why Personal laptops?***
 
-2. Microsoft Excel (Microsoft 365 version) with personal microsoft account signed in. (see [how-to](/chapters/Setup-anacondacode.qmd))
+      - Company-managed laptops tend to have restrictive IT policies that prevent us from installing the tools as we need.
 
-    - Preferrably desktop app
-    
-    - Alternatively, Excel Online (via Microsoft Account, see "2" in the linked setup guide)
+2. R (see [Get Started with R](/chapters/Setup-R.qmd))
 
-    - ***Why Personal Account?***
-      
-      - Similar to the above, organization Microsoft 365 accounts tend to have restrictive IT policies that tend to prohit us from installing Add-ins, which are needed for this workshop.
+3. Positron (see [Get Started with Positron](/chapters/Setup-positron.qmd))
 
-3. Anaconda Code and Anaconda Toolbox with an Anaconda Account signed in  (see [how-to](/chapters/Setup-anacondacode.qmd))
-
-🎉🎉 **That's it!! That's all the setup we need to get the show going! I look forward to seeing you see the session!**
+🎉🎉 **That's it!! That's all the setup we need to get the show going! I look forward to seeing you at the session!**

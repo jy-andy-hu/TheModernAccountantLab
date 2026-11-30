@@ -1,13 +1,13 @@
 ---
 title: "Excel and Python: A Tale of Two Power Tools"
-description: "A hands-on lab pairing Excel dynamic arrays with Python in Excel."
+description: "A hands-on lab pairing Excel dynamic arrays with Microsoft's built-in Python in Excel."
 categories: [Analytics, Python, In-Depth]
 order: 3
 ---
 
 ## Description
 
-Microsoft Excel dynamic array functions and Python in Excel are both very powerful tools. This seminar offers a hands-on lab-style learning environment. We will complete a series of advanced data processing and data visualization tasks that require Microsoft Excel's dynamic array functions and Python in Excel. This doubles as a quick and basic introduction to Python for data analytics to beginners. We will end our journey with a practical understanding how to consciously choose between dynamic array functions and Python in Excel. Bonus knowledge include the current analytics landscape, how to advance learning and problem-solving analytics with Python.
+Microsoft Excel dynamic array functions and Python in Excel are both very powerful tools. This seminar offers a hands-on lab-style learning environment. We will complete a series of advanced data processing and data visualization tasks that require Microsoft Excel's dynamic array functions and Python in Excel. This doubles as a quick and basic introduction to Python for data analytics to beginners. We will end our journey with a practical understanding of how to consciously choose between dynamic array functions and Python in Excel, including what it means that Python in Excel runs in the Microsoft cloud. Bonus knowledge includes the current analytics landscape, and how to advance learning and problem-solving analytics with Python.
 
 
 ## Length
@@ -26,7 +26,7 @@ Upon completion of this course, you will:
 
 - Apply Python in Excel to tackle data processing and data visualization tasks. 
 
-- Understand the potential, impact and trade-off of using Python in Excel. 
+- Understand the potential, impact and trade-offs of using Python in Excel, including cloud-based processing, data governance and licensing considerations.
 
 - Understand the current analytics landscape, data technology landscape, and basic concepts of cloud computing.
 
@@ -45,3 +45,17 @@ No previous programming knowledge required. This is beginner friendly session.
 To get the most out of this session, you should have a few years of experience using Microsoft Excel. You should be comfortable with concepts like Pivot Tables, lookups, and basic functions such as SUM and SUMIFS.
 
 To fully engage in this course, please ensure you have access to a personal computer (Windows or macOS) and are prepared to install the necessary tools prior to the seminar. This will allow you to follow along with the hands-on exercises and make the most of the learning experience.
+
+### Software Requirements
+
+This session uses **Python in Excel**, which is built into Microsoft 365. Nothing needs to be installed, but **not every Microsoft 365 subscription includes it, and some include it only as a preview feature.**
+
+Please check Microsoft's [Python in Excel availability](https://support.microsoft.com/en-us/office/python-in-excel-availability-781383e6-86b9-4156-84fb-93e786f7cab0) page **before registering** to see whether you can follow the Python exercises hands-on. Then follow [Get Started with Python in Excel](Setup-pythoninexcel.qmd) to get set up.
+
+**No access to Python in Excel? You can still take this course.** You will:
+
+- Learn and practice advanced Excel dynamic array functions hands-on, as these work in any Microsoft 365 version of Excel and in Excel 2021 or later.
+
+- Get an introduction to Python for data analytics by following every Python exercise demonstrated live.
+
+The setup guide explains your options in more detail.

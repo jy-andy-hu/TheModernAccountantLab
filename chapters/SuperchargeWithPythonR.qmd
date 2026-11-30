@@ -41,7 +41,7 @@ Upon completion of this course, you will be able to:
 
 - Set up R (or Python) for analytical projects productively;
 - Work with R (or Python) to import data, process data, visualize data and export outputs, to achieve an integrated data analytical process;
-- Work with R (or Python) directly within Microsoft Excel;
+- Work with Microsoft Excel data in R (or directly within Excel using Python in Excel);
 - Appreciate main infographic types and when to use each chart type;
 - Systematically deliberate on and execute on data visualization tasks; 
 - Understand the key concepts about relational databases;

@@ -63,7 +63,7 @@ This course appeals to several demographics:
 
 This semimnar is beginner friendly. 
 
-Any prior programming experience is welcome but not necessary. If in doubt, please consider taking [Elevate Accounting with Analytics in R](/chapters/ElevateAccountingWithAnalytics-R.qmd) first.
+Any prior programming experience is welcome but not necessary. If in doubt, please consider taking [Excel Accounting with R](/chapters/ExcelAccountingwithR.qmd) first.
 
 Users should have 2-3 years of experiences in working with tabular datasets and spreadsheet software such as Microsoft Excel.
 

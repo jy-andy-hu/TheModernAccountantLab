@@ -8,6 +8,7 @@ listing:
     - "chapters/*.qmd"
     - "!chapters/*before-we-start*.qmd"
     - "!chapters/Setup-*.qmd"
+    - "!chapters/*Deprecated*.qmd"
   type: grid
   grid-columns: 3
   categories: true

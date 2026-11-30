@@ -14,7 +14,7 @@ AI has lowered the barrier to programming, but not removed the need for judgment
 
 ## Note
 
-This session sits in the [R arena](../r.qmd), right after "Elevate Accounting with Analytics in R". A parallel session, [AI with Python](AI-Python.qmd), serves the Python arena.
+This session sits in the [R arena](../r.qmd), right after "Excel Accounting with R". A parallel session, [AI with Python](AI-Python.qmd), serves the Python arena.
 
 :::
 
@@ -50,5 +50,5 @@ Hands-on exercises use realistic, simulated (never confidential) data. Examples 
 
 ## Prerequisite(s)
 
-Completion of [Elevate Accounting with Analytics in R](ElevateAccountingWithAnalytics-R.qmd) or equivalent hands-on R experience is required. You need to understand code to trust it, so this session builds on the fundamentals rather than replacing them. See the [R Setup Guide](Setup-R.qmd) for the tools.
+Completion of [Excel Accounting with R](ExcelAccountingwithR.qmd) or equivalent hands-on R experience is required. You need to understand code to trust it, so this session builds on the fundamentals rather than replacing them. See the [R Setup Guide](Setup-R.qmd) for the tools.
 
